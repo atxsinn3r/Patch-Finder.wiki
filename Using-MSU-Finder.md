@@ -49,7 +49,7 @@ msu_finder -q "Internet Explorer" -s Google -d /tmp
 
 # Other useful tools
 
-Patch Finder also includes some smaller tools that assist you with going through patches.
+Patch Finder also includes some smaller tools in the [tools directory](https://github.com/wchen-r7/Patch-Finder/tree/master/tools) that assist you with going through patches.
 
 ## extract_msu.bat
 
