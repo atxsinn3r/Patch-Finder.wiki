@@ -17,7 +17,7 @@ Usage example:
 Download all the IE patches and save them to /tmp:
 
 ```
-msu_finder.rb -q "Internet Explorer" -d /tmp/
+msu_finder -q "Internet Explorer" -d /tmp/
 ```
 
 ## Google Custom Search API
@@ -44,7 +44,7 @@ Usage example:
 Download all the IE patches and save them to /tmp:
 
 ```
-msu_finder.rb -q "Internet Explorer" -s Google -d /tmp
+msu_finder -q "Internet Explorer" -s Google -d /tmp
 ```
 
 # Other useful tools
